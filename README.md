@@ -1,103 +1,23 @@
-<h1 align="center">Hi 👋, I'm Ashwani Yadav</h1>
+# Ashwani Kumar Yadav
 
-<h3 align="center">
-🚀 Passionate about AI, Machine Learning, Cybersecurity, Cloud Computing & Full Stack Development
-</h3>
+I’m a B.Tech Computer Science and Engineering student at ABES Engineering College, Ghaziabad, graduating in 2028. I build web applications with JavaScript, Express and MongoDB and practice data structures and algorithms in C++. I’m seeking software development internships.
 
-<p align="center">
-🎓 BTech CSE Student | 💻 Developer | 🌱 Lifelong Learner
-</p>
+[Portfolio](https://ashwaniyadav46.github.io/portfolio-website/) · [LinkedIn](https://www.linkedin.com/in/ashwani-yadavdsa/) · [LeetCode](https://leetcode.com/u/ashwani_codess/) · [Codolio](https://codolio.com/profile/ashwani18)
 
----
+## Selected work
 
-## 🧠 About Me
+- [Simple E-commerce Store](https://github.com/ashwaniyadav46/codealpha_tasks-/tree/main/Task-1-Ecommerce) — catalog, cart, checkout and order history from my CodeAlpha internship.
+- [Mini Social Media Platform](https://github.com/ashwaniyadav46/codealpha_tasks-/tree/main/Task-2-Social-Media) — a feed with profiles, comments, likes and follows.
+- [C++ problem solving](https://github.com/ashwaniyadav46/dsa-cpp) — solutions covering arrays, stacks, linked lists and binary trees.
 
-- 🔭 Currently improving my development & problem-solving skills
-- 🌱 Learning **JavaScript, Backend Development & Machine Learning**
-- 💡 Interested in **AI, Cybersecurity, Cloud Computing & Full Stack Web Development**
-- ⚡ Love building projects and exploring new technologies
-- 🎯 Goal: To work in top tech companies and build impactful products
+## What I’m learning
 
----
+I’m developing my backend skills and exploring machine learning with Python. My coursework includes DBMS, operating systems and object-oriented programming.
 
-## 🚀 Tech Stack
+## Repository guide
 
-### 👨‍💻 Languages
-<p>
-<img src="https://skillicons.dev/icons?i=cpp,java,python,javascript" />
-</p>
-
-### 🌐 Web Development
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,nodejs,react" />
-</p>
-
-### ☁️ Cloud & Tools
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,aws" />
-</p>
-
----
-
-## 📚 Currently Learning
-
-- Backend Development
-- React.js
-- Machine Learning Basics
-- Cloud Fundamentals
-- Data Structures & Algorithms
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=ashwaniyadav46&show_icons=true&theme=tokyonight" height="180em"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashwaniyadav46&layout=compact&theme=tokyonight" height="180em"/>
-</p>
-
----
-
-## 🔥 GitHub Streak
-
-<p align="center">
-<img src="https://streak-stats.demolab.com?user=ashwaniyadav46&theme=tokyonight" />
-</p>
-
----
-
-## 🐍 Contribution Snake
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" />
-</p>
-
----
-
-## 🎯 Goals for 2026
-
-- 🚀 Build strong AI & Full Stack projects
-- 🧠 Master DSA and problem solving
-- ☁️ Learn Cloud & Deployment
-- 🔐 Explore Cybersecurity tools
-- 🌍 Contribute to Open Source
-
----
-
-## 📫 Connect With Me
-
-<p>
-<a href="https://github.com/ashwaniyadav46">
-<img src="https://skillicons.dev/icons?i=github" />
-</a>
-
-<a href="https://linkedin.com">
-<img src="https://skillicons.dev/icons?i=linkedin" />
-</a>
-</p>
-
----
-
-<p align="center">
-✨ Code • Learn • Build • Repeat ✨
-</p>
+- **Web development** · [Practice](https://github.com/ashwaniyadav46/full-stack-web-development) · [Projects](https://github.com/ashwaniyadav46/full-stack-projects)
+- **AI and ML** · [Practice](https://github.com/ashwaniyadav46/ai-ml-learning) · [Projects](https://github.com/ashwaniyadav46/ai-ml-projects)
+- **Java** · [Practice](https://github.com/ashwaniyadav46/java-programming) · [Projects](https://github.com/ashwaniyadav46/java-projects)
+- **Cloud** · [Practice](https://github.com/ashwaniyadav46/cloud-computing) · [Projects](https://github.com/ashwaniyadav46/cloud-projects)
+- **Security** · [Practice](https://github.com/ashwaniyadav46/cybersecurity-labs) · [Projects](https://github.com/ashwaniyadav46/cybersecurity-projects)
