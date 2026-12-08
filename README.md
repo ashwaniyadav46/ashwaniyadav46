@@ -10,14 +10,6 @@ I’m a B.Tech Computer Science and Engineering student at ABES Engineering Coll
 - [Mini Social Media Platform](https://github.com/ashwaniyadav46/codealpha_tasks-/tree/main/Task-2-Social-Media) — a feed with profiles, comments, likes and follows.
 - [C++ problem solving](https://github.com/ashwaniyadav46/dsa-cpp) — solutions covering arrays, stacks, linked lists and binary trees.
 
-## What I’m learning
+## Academic interests
 
-I’m developing my backend skills and exploring machine learning with Python. My coursework includes DBMS, operating systems and object-oriented programming.
-
-## Repository guide
-
-- **Web development** · [Practice](https://github.com/ashwaniyadav46/full-stack-web-development) · [Projects](https://github.com/ashwaniyadav46/full-stack-projects)
-- **AI and ML** · [Practice](https://github.com/ashwaniyadav46/ai-ml-learning) · [Projects](https://github.com/ashwaniyadav46/ai-ml-projects)
-- **Java** · [Practice](https://github.com/ashwaniyadav46/java-programming) · [Projects](https://github.com/ashwaniyadav46/java-projects)
-- **Cloud** · [Practice](https://github.com/ashwaniyadav46/cloud-computing) · [Projects](https://github.com/ashwaniyadav46/cloud-projects)
-- **Security** · [Practice](https://github.com/ashwaniyadav46/cybersecurity-labs) · [Projects](https://github.com/ashwaniyadav46/cybersecurity-projects)
+My current domain at ABES is cybersecurity. I’m interested in exploring machine learning and data science with Python. So far, my hands-on work has focused on web development and C++ problem solving.
